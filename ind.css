@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: beige;
+    background-color: black;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.cn{
+    text-align: center;
+    width: 300px;
+    position: relative;
+}
+.counter{
+    font-size: 40px;
+}
+.loading-bar-back{
+    position: absolute;
+    height: 8px;
+    width: 100%;
+    background-color: bisque;
+    border-radius: 5px;
+    border: none;
+}
+.loading-bar-front{
+    position: absolute;
+    height: 8px;
+    width: 0%;
+    background-color:orangered ;
+    border-radius: 5px;
+    border: none;
+}
